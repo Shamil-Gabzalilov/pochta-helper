@@ -1,0 +1,16 @@
+/node_modules/
+/Отчёты/
+/Бланки/
+*.pdf
+*.log
+.env
+.env.*
+letters.json
+letters.json.*.tmp
+Chrome/
+*.zip
+*.har
+*.crdownload
+storageState.json
+playwright-report/
+test-results/
