@@ -5,6 +5,7 @@
   "description": "Помощник для оформления бумажных заказных писем и скачивания отчётов Почты России",
   "engines": { "node": ">=22" },
   "scripts": {
+    "preinstall": "node license.cjs",
     "letter": "node letter.cjs",
     "report": "node report.cjs",
     "test": "node --test"

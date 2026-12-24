@@ -7,6 +7,8 @@ if errorlevel 1 (
   echo Установите Node.js версии 22 или новее с npm с https://nodejs.org/
   goto failed
 )
+node "%~dp0license.cjs"
+if errorlevel 1 goto failed
 echo Установка зависимостей...
 call npm.cmd ci --ignore-scripts --no-audit --no-fund
 if errorlevel 1 (

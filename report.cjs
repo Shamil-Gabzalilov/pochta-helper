@@ -162,6 +162,7 @@ async function manualReport(page, number, directory, terminal) {
 }
 
 async function main() {
+  await require('./license.cjs').acceptLicense();
   const terminal = readline.createInterface({ input: process.stdin, output: process.stdout });
   let browser;
   try {

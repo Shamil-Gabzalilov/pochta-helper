@@ -222,6 +222,7 @@ async function keepDownload(download, directory) {
 }
 
 async function main() {
+  await require('./license.cjs').acceptLicense();
   const terminal = readline.createInterface({ input: process.stdin, output: process.stdout });
   const downloads = new Set();
   let browser;
